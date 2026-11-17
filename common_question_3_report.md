@@ -25,7 +25,7 @@
 
 반면 가스유틸리티와 가정용품(0.2561), 석유와가스와 항공사(0.2847)는 상대적으로 낮은 상관관계를 기록하였다.
 
-![업종 간 일별 수익률 상관계수](01_sector_correlation_heatmap.png)
+![업종 간 일별 수익률 상관계수](common3_report_with_figures/01_sector_correlation_heatmap.png)
 
 따라서 업종들은 전반적으로 같은 방향으로 움직이는 경향이 있었지만, 산업적 특성에 따라 동행하는 정도에는 차이가 있었다.
 
@@ -43,7 +43,7 @@
 | 2025년 | 0.5433 |
 | 2026년 | 0.6542 |
 
-![업종 간 상관관계의 시간 변화](02_rolling_sector_correlation.png)
+![업종 간 상관관계의 시간 변화](common3_report_with_figures/02_rolling_sector_correlation.png)
 
 2025년에는 업종 간 동행성이 상대적으로 약해졌지만, 2026년에는 다시 강해졌다. 이를 통해 업종 간 상관관계가 일정하게 유지되는 것이 아니라 시기에 따라 변화한다는 사실을 확인하였다.
 
@@ -59,7 +59,7 @@
 | 보통 날 | 488일 | 0.3933 |
 | 차이 | - | +0.4820 |
 
-![시장 급변일과 보통 날의 업종 간 상관계수 비교](03_market_shock_correlation.png)
+![시장 급변일과 보통 날의 업종 간 상관계수 비교](common3_report_with_figures/03_market_shock_correlation.png)
 
 시장 급변일의 평균 상관계수는 보통 날보다 0.4820 높았다. 또한 2,016개 업종 쌍 모두 급변일에 더 높은 상관계수를 보였다.
 
