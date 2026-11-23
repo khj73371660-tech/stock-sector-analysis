@@ -37,10 +37,10 @@
 피어슨 상관계수는 두 변수 사이의 **선형관계**가 얼마나 강한지 측정하는 방법으로, X가 증가할 때 Y가 직선적인 형태로 증가하거나 감소하는지를 확인한다.
 
 $$
-r = \frac{\operatorname{Cov}(X,Y)}{\sigma_X \sigma_Y}
+r = \frac{\mathrm{Cov}(X,Y)}{\sigma_X \sigma_Y}
 $$
 
-- $\operatorname{Cov}(X,Y)$: X와 Y의 공분산
+- $\mathrm{Cov}(X,Y)$: X와 Y의 공분산
 - $\sigma_X$: X의 표준편차
 - $\sigma_Y$: Y의 표준편차
 
