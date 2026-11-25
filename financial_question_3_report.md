@@ -108,7 +108,7 @@ $$
 
 #### (2) 업종별 추정 오차 비교
 
-![업종별 추정 오차 중앙값](step1_sector_error_ranking.png)
+![업종별 추정 오차 중앙값](/financial3_report_with_figures/figures/step1_sector_error_ranking.png)
 
 **추정 오차 상위 5개 업종**
 
@@ -136,7 +136,7 @@ $$
 
 #### (3) 업종별 추정 오차 분포
 
-![업종별 추정 오차 분포](step1_sector_error_boxplot.png)
+![업종별 추정 오차 분포](/financial3_report_with_figures/figures/step1_sector_error_boxplot.png)
 
 | 업종 | 제1사분위수 | 중앙값 | 제3사분위수 | IQR |
 |---|---:|---:|---:|---:|
@@ -228,7 +228,7 @@ $$
 
 #### (1) 시점별 추정 오차 변화
 
-![시점별 추정 오차 변화](step2_forecast_error_trend.png)
+![시점별 추정 오차 변화](/financial3_report_with_figures/figures/step2_forecast_error_trend.png)
 
 | 시점 | MAE(억 원) | sAPE 평균 | sAPE 중앙값 |
 |---|---:|---:|---:|
@@ -247,7 +247,7 @@ sAPE 중앙값은 90일 전 29.86%에서 확정 직전 23.85%로 약 6.02%p 감�
 
 #### (2) 추정치 수정 방향
 
-![추정치 수정 방향](step2_revision_direction.png)
+![추정치 수정 방향](/financial3_report_with_figures/figures/step2_revision_direction.png)
 
 | 비교 구간 | 상향 수정 | 하향 수정 | 변화 없음 | 오차 감소 |
 |---|---:|---:|---:|---:|
@@ -291,7 +291,7 @@ $$
 
 양수이면 업종의 추정 오차 중앙값 감소, 음수이면 추정 오차 중앙값 증가를 의미한다.
 
-![업종별 추정 오차 개선폭](step2_sector_error_improvement.png)
+![업종별 추정 오차 개선폭](/financial3_report_with_figures/figures/step2_sector_error_improvement.png)
 
 | 구분 | 업종 수 | 비율 |
 |---|---:|---:|
@@ -389,7 +389,7 @@ $$
 
 #### (3) 업종별 추정 방향
 
-![업종별 과대·과소 추정 비율](step3_sector_direction.png)
+![업종별 과대·과소 추정 비율](/financial3_report_with_figures/figures/step3_sector_direction.png)
 
 | 구분 | 업종 수 | 비율 |
 |---|---:|---:|
@@ -423,7 +423,7 @@ $$
 
 #### (4) 업종별 부호 있는 추정 오차 분포
 
-![업종별 추정 오차 방향과 분포](step3_signed_error_boxplot.png)
+![업종별 추정 오차 방향과 분포](/financial3_report_with_figures/figures/step3_signed_error_boxplot.png)
 
 생명과학도구및서비스 업종의 SPE 중앙값은 -48.28%로 과대 추정 방향의 상대적 오차가 크게 나타났다.
 
@@ -433,7 +433,7 @@ $$
 
 #### (5) 분기별 추정 방향 변화
 
-![분기별 추정 방향 변화](step3_quarter_direction.png)
+![분기별 추정 방향 변화](/financial3_report_with_figures/figures/step3_quarter_direction.png)
 
 | 실적 대상 기간 | 관측 건수 | 과대 추정 | 과소 추정 |
 |---|---:|---:|---:|
@@ -559,8 +559,10 @@ $$
 
 따라서 업종별 실적 추정의 정확성을 평가하기 위해서는 금액 기준의 오차뿐만 아니라 상대적 오차의 크기, 시간에 따른 수정 과정, 추정 방향의 쏠림을 종합적으로 고려해야 한다.
 
+---
+
 ## 9. 분석 코드
 
-- [세부질문 1. 업종별 추정 오차 분포](financial_question3_step1.py)
-- [세부질문 2. 추정치 수정 과정](financial_question3_step2.py)
-- [세부질문 3. 추정 방향의 쏠림](financial_question3_step3.py)
+- [세부질문 1. 업종별 추정 오차 분포](./code/financial_question3_step1.py)
+- [세부질문 2. 추정치 수정 과정](./code/financial_question3_step2.py)
+- [세부질문 3. 추정 방향의 쏠림](./code/financial_question3_step3.py)
