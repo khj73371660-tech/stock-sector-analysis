@@ -445,28 +445,3 @@ $$
 
 부채비율은 기업의 재무적 안정성을 나타내는 중요한 지표이지만, 업종별 주가 변동성을 설명하기 위해서는 산업 특성, 시장 민감도 및 종목 간 공분산 등 다른 요인도 함께 고려할 필요가 있다.
 
----
-
-## 8. 분석 코드 및 결과 데이터
-
-### 분석 코드
-
-- [세부질문 1 분석 코드](./code/financial_question4_step1.py)
-- [세부질문 2 분석 코드](./code/financial_question4_step2.py)
-
-### 주요 결과 데이터
-
-- [기준일 종목별 부채비율](./data/step1_baseline_debt_all.csv)
-- [종목별 분석 결과](./data/step1_stock_summary.csv)
-- [업종별 일별 수익률](./data/step1_sector_daily_returns.csv)
-- [전체 업종별 분석 결과](./data/step1_sector_summary_all.csv)
-- [기본 분석 대상 업종별 결과](./data/step1_sector_summary_main.csv)
-- [부채비율 집단별 변동성](./data/step1_debt_group_summary.csv)
-- [세부질문 1 민감도 분석](./data/step1_sensitivity.csv)
-- [일별 시장 수익률](./data/step2_market_returns.csv)
-- [시장 상황 구분](./data/step2_market_regimes.csv)
-- [시장 상황별 요약 통계량](./data/step2_market_summary.csv)
-- [업종별 시장 상황 비교](./data/step2_sector_regime_summary.csv)
-- [부채비율 집단별 시장 상황 비교](./data/step2_debt_group_regime_summary.csv)
-- [시장 상황별 상관계수](./data/step2_regime_correlations.csv)
-- [세부질문 2 민감도 분석](./data/step2_sensitivity.csv)
