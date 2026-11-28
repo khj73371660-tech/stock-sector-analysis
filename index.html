@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전체시장 및 재무제표 분석</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #f5f7fa;
+    color: #263348;
+    font-family: "Pretendard", "Malgun Gothic", sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    background: #172d49;
+    color: white;
+    padding: 65px 25px;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+header p {
+    color: #cbd5e1;
+    margin: 5px 0;
+}
+
+main {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+section {
+    background: white;
+    border: 1px solid #e1e6ed;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #172d49;
+    font-size: 23px;
+    margin-top: 0;
+    border-bottom: 2px solid #e1e6ed;
+    padding-bottom: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    padding: 22px;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    background: #f8fafc;
+}
+
+.card strong {
+    font-size: 19px;
+}
+
+.question {
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e9ef;
+}
+
+.question:last-child {
+    border-bottom: none;
+}
+
+.question h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+a {
+    color: #245c9e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.link {
+    display: inline-block;
+    background: #edf2f8;
+    border-radius: 5px;
+    padding: 5px 12px;
+    margin: 3px 5px 3px 0;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+    <p>JEONBUK NATIONAL UNIVERSITY · STATISTICS</p>
+    <h1>전체시장 및 재무제표 분석</h1>
+    <p>기말 프로젝트 | 1차 최종 발표</p>
+    <p>전북대학교 통계학과</p>
+    <p>자료 수집 기간: 2024.03.27 ~ 2026.09.02</p>
+</div>
+</header>
+
+<main>
+
+<section>
+    <h2>01. 프로젝트 개요</h2>
+
+    <p>
+    약 2년 반 동안 수집된 국내 주식시장의 주가 및
+    재무제표 자료를 활용하여 시장 구조의 변화,
+    업종별 수익률 및 기업의 재무적 특성과
+    주가 사이의 관계를 분석하였다.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <strong>2,403,074개</strong>
+            <p>원본 HTML 파일</p>
+        </div>
+
+        <div class="card">
+            <strong>591개</strong>
+            <p>자료 수집 날짜 폴더</p>
+        </div>
+
+        <div class="card">
+            <strong>9개</strong>
+            <p>필수 분석 질문</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>02. 최종 발표 및 통합 보고서</h2>
+
+    <div class="cards">
+        <div class="card">
+            <strong>최종 발표 자료</strong>
+            <p>PPT 및 PDF</p>
+            <p>준비 중</p>
+        </div>
+
+        <div class="card">
+            <strong>최종 통합 보고서</strong>
+            <p>전체 분석 결과 및 종합 결론</p>
+            <p>준비 중</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>03. 공통 질문</h2>
+
+    <div class="question">
+        <h3>Q1. 시가총액 순위는 2년 반 동안 얼마나 바뀌었는가?</h3>
+        <a class="link" href="./common_question_1_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/common1_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>Q2. 업종 간 수익률의 차이는 벌어졌는가, 좁혀졌는가?</h3>
+        <a class="link" href="./common_question_2_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/common2_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>Q3. 업종들은 같이 움직이는가, 따로 움직이는가?</h3>
+        <a class="link" href="./common_question_3_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/common3_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>Q4. 거래량은 가격을 앞서는가, 뒤따르는가?</h3>
+        <a class="link" href="./common_question_4_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/common4_report_with_figures">코드 및 결과 파일</a>
+    </div>
+</section>
+
+<section>
+    <h2>04. 재무제표 필수질문</h2>
+
+    <div class="question">
+        <h3>F1. 영업이익률이 높은 업종이 수익률도 높았는가?</h3>
+        <a class="link" href="./financial_question_1_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/financial1_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>F2. 실적 발표 전후 주가는 어떻게 반응했는가?</h3>
+        <a class="link" href="./financial_question_2_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/financial2_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>F3. 추정치는 어느 업종에서 가장 많이 빗나갔는가?</h3>
+        <a class="link" href="./financial_question_3_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/financial3_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>F4. 부채비율이 높은 업종이 더 크게 흔들렸는가?</h3>
+        <a class="link" href="./financial_question_4_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/financial4_report_with_figures">코드 및 결과 파일</a>
+    </div>
+
+    <div class="question">
+        <h3>F5. PBR이 1 아래인 종목은 2년 반 뒤 어떻게 됐는가?</h3>
+        <a class="link" href="./financial_question_5_report.html">상세 보고서</a>
+        <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis/tree/main/financial5_report_with_figures">코드 및 결과 파일</a>
+    </div>
+</section>
+
+<section>
+    <h2>05. 분석 코드 및 연구 자료</h2>
+
+    <p>
+    각 질문의 분석 코드, 그래프, 중간 결과 및
+    CSV 파일은 GitHub 저장소에 정리하였다.
+    </p>
+
+    <a class="link" href="https://github.com/khj73371660-tech/stock-sector-analysis">
+        전체 GitHub 저장소 보기
+    </a>
+</section>
+
+</main>
+
+<footer>
+    전북대학교 통계학과 | 2026 기말 프로젝트
+</footer>
+
+</body>
+</html>
