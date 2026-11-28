@@ -46,6 +46,9 @@
 
 금융업종은 일반 기업과 부채 구조가 다르므로 기본 분석에서 제외하고, 금융업종을 포함한 결과는 민감도 분석에서 별도로 확인하였다.
 
+
+본 분석은 시장에서 비중이 큰 일부 업종의 특성을 비교하는 것이 아니라, 업종별 부채비율과 수익률 변동성 사이의 전반적인 관계를 확인하는 것을 목적으로 한다. 따라서 시가총액 상위 업종으로 분석 대상을 제한하지 않고, 재무정보 및 주가 데이터의 확보 여부와 최소 관측 기준을 충족하는 61개 업종을 선정하였다. 또한 업종 선정 기준이 분석 결과에 미치는 영향을 확인하기 위해 민감도 분석을 수행하였다.
+
 ### 2.3. 주가 데이터 전처리
 
 - 종가 또는 전일 기준가격이 유효하지 않은 관측값 제외
@@ -106,7 +109,7 @@ $$
 
 ### 3.1. 업종별 부채비율과 변동성의 관계
 
-![업종별 부채비율과 수익률 변동성](./figures/step1_debt_volatility_scatter.png)
+![업종별 부채비율과 수익률 변동성](./financial4_report_with_figures/figures/step1_debt_volatility_scatter.png)
 
 *그림 1. 업종별 부채비율 중앙값과 연환산 수익률 변동성*
 
@@ -144,7 +147,7 @@ $$
 
 상관계수만으로 확인하기 어려운 집단별 차이를 살펴보기 위해 61개 업종을 부채비율 순서에 따라 저부채, 중부채, 고부채 집단으로 구분하였다.
 
-![부채비율 집단별 변동성](./figures/step1_debt_group_boxplot.png)
+![부채비율 집단별 변동성](./financial4_report_with_figures/figures/step1_debt_group_boxplot.png)
 
 *그림 2. 부채비율 3분위 집단별 연환산 변동성 분포*
 
@@ -168,7 +171,7 @@ $$
 
 분석 결과가 특정 변수 정의나 표본 선정 기준에 의존하는지 확인하기 위해 분석 조건을 변경하였다.
 
-![부채비율과 변동성의 민감도 분석](./figures/step1_sensitivity.png)
+![부채비율과 변동성의 민감도 분석](./financial4_report_with_figures/figures/step1_sensitivity.png)
 
 *그림 3. 분석 정의에 따른 피어슨 및 스피어만 상관계수 비교*
 
@@ -191,7 +194,7 @@ $$
 동일가중 포트폴리오의 분산은 다음과 같이 표현할 수 있다.
 
 $$
-Var(R)=\frac{1}{N^2}\left[\sum_{i=1}^{N}Var(r_i)+2\sum_{i<k}Cov(r_i,r_k)\right]
+Var(R)=\frac{1}{N^2}\left(\sum_{i=1}^{N}Var(r_i)+2\sum_{i=1}^{N-1}\sum_{k=i+1}^{N}Cov(r_i,r_k)\right)
 $$
 
 업종 수익률의 변동성은 개별 종목의 분산뿐만 아니라 종목 간 공분산에도 영향을 받는다.
@@ -226,7 +229,7 @@ $$
 
 시장 수익률 하위 10%에 해당하는 거래일을 급락일로 정의하고 나머지 거래일을 보통일로 구분하였다.
 
-![시장 수익률과 급락일 구분](./figures/step2_market_crash_days.png)
+![시장 수익률과 급락일 구분](./financial4_report_with_figures/figures/step2_market_crash_days.png)
 
 *그림 4. 일별 시장 수익률과 하위 10% 급락일*
 
@@ -244,7 +247,7 @@ $$
 
 ### 4.2. 시장 상황별 부채비율과 변동성의 관계
 
-![시장 상황별 부채비율과 변동성](./figures/step2_regime_volatility_scatter.png)
+![시장 상황별 부채비율과 변동성](./financial4_report_with_figures/figures/step2_regime_volatility_scatter.png)
 
 *그림 5. 보통일과 급락일의 부채비율 및 일별 수익률 변동성 관계*
 
@@ -263,7 +266,7 @@ $$
 
 ### 4.3. 부채비율 집단별 평균 수익률 비교
 
-![부채비율 집단별 평균 수익률](./figures/step2_group_returns.png)
+![부채비율 집단별 평균 수익률](./financial4_report_with_figures/figures/step2_group_returns.png)
 
 *그림 6. 보통일과 급락일의 부채비율 집단별 평균 수익률*
 
@@ -291,7 +294,7 @@ $$
 
 ### 4.4. 부채비율 집단별 변동성 비교
 
-![부채비율 집단별 변동성 비교](./figures/step2_group_volatility.png)
+![부채비율 집단별 변동성 비교](./financial4_report_with_figures/figures/step2_group_volatility.png)
 
 *그림 7. 보통일과 급락일의 부채비율 집단별 일별 변동성*
 
@@ -351,8 +354,7 @@ $$
 
 급락일 선정 기준과 수익률 가중 방식을 변경하여 분석 결과의 안정성을 확인하였다.
 
-![시장 상황별 민감도 분석](./figures/step2_sensitivity.png)
-
+![시장 상황별 민감도 분석](./financial4_report_with_figures/figures/step2_sensitivity.png)
 *그림 8. 급락일 및 수익률 정의에 따른 상관계수 비교*
 
 | 분석 기준 | 급락 기준(%) | 급락일 수 | 보통일 Pearson | 급락일 Pearson | 급락일 Spearman |
