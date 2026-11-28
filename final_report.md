@@ -36,51 +36,51 @@ Q2–Q4의 대표 업종은 기준일 시가총액 비중 약 71.13%를 차지�
 
 ### Q1. 시가총액 순위는 2년 반 동안 얼마나 바뀌었는가?
 
-![상위 30위 구성 변화](common1_report_with_figures/01_top30_retention.png)
+![상위 30위 구성 변화](01_common_questions/Q1_market_cap/01_top30_retention.png)
 
 최초 상위 30개 종목 중 19개(63.33%)가 최종에도 유지되었으며 11개가 교체되었다. 신규 진입 종목 중 전기장비 3개, 조선 2개로 두 업종이 45.45%를 차지하였다. 업종별 시가총액 순위에서도 전기장비는 19위에서 8위, 조선은 12위에서 6위로 상승하였다. 반도체는 1위를 유지하였다.
 
-![업종별 시가총액 순위 변화](common1_report_with_figures/04_sector_marketcap_rank_change.png)
+![업종별 시가총액 순위 변화](01_common_questions/Q1_market_cap/04_sector_marketcap_rank_change.png)
 
 최초·최종 상위 30개 종목의 시가총액 60개 관측값은 원본 HTML과 모두 일치하였다. 최초 업종을 고정한 비교에서도 전기장비와 조선의 순위 상승 방향이 유지되었다. 다만 순위는 주가와 발행주식 수, 다른 기업의 변화에도 영향을 받는다.
 
 **결론:** 기존 대형주가 상당 부분 유지되는 가운데 전기장비와 조선 등 일부 업종의 상대적 시장 지위가 상승하였다.
 
-[상세 보고서](common_question_1_report.md) · [코드 및 결과](common1_report_with_figures/)
+[상세 보고서](01_common_questions/Q1_market_cap/README.md) · [코드 및 결과](01_common_questions/Q1_market_cap/)
 
 ### Q2. 업종 간 수익률 격차는 벌어졌는가, 좁혀졌는가?
 
-![업종별 누적지수](common2_report_with_figures/01_sector_index.png)
+![업종별 누적지수](01_common_questions/Q2_sector_returns/01_sector_index.png)
 
 전일 시가총액 가중 일별 수익률을 복리로 연결하여 업종별 누적지수를 구성하였다. 반도체는 +305.12%, 조선은 +169.88%, 화학은 -27.09%를 기록하였다. 최고·최저 업종 간 차이는 332.21%p였다.
 
-![업종 간 누적지수 분산](common2_report_with_figures/03_dispersion.png)
+![업종 간 누적지수 분산](01_common_questions/Q2_sector_returns/03_dispersion.png)
 
 누적지수의 횡단면 분산은 시작일 0에서 2026년 6월 25일 23,649.47까지 확대되었고 종료일에는 9,291.15로 감소하였다. 최대 시점에는 상위 3개 업종이 분산의 71.15%, 종료일에는 상위 5개 업종이 73.70%를 설명하였다. 반도체의 수익률은 동일가중 방식에서 +33.82%로 크게 낮아졌다.
 
 **결론:** 대표 업종의 누적 성과 격차는 확대된 뒤 일부 축소되었으며, 격차의 크기는 가중 방식과 극단값 처리에 영향을 받았다.
 
-[상세 보고서](common_question_2_report.md) · [코드 및 결과](common2_report_with_figures/)
+[상세 보고서](01_common_questions/Q2_sector_returns/README.md) · [코드 및 결과](01_common_questions/Q2_sector_returns/)
 
 ### Q3. 업종들은 같이 움직이는가, 따로 움직이는가?
 
-![업종 간 상관관계](common3_report_with_figures/01_top13_correlation_heatmap.png)
+![업종 간 상관관계](01_common_questions/Q3_sector_correlation/01_top13_correlation_heatmap.png)
 
 13개 업종의 78개 업종 쌍을 541거래일 동안 비교하였다. 전체 기간 평균 피어슨 상관계수는 0.4986이었다. 전기제품–화학은 0.8817, 양방향미디어와서비스–조선은 0.2525였다. 60거래일 이동 평균 상관계수는 0.1921~0.7731 범위에서 변화하였다.
 
-![시장 급변일과 보통 날](common3_report_with_figures/03_top13_market_shock.png)
+![시장 급변일과 보통 날](01_common_questions/Q3_sector_correlation/03_top13_market_shock.png)
 
 13개 업종 평균 수익률의 절댓값 상위 10%를 급변일로 정의하였다. 급변일 55일의 평균 상관계수는 0.8242, 보통 날 486일은 0.2508이었다. 다만 급변일 선정 자체가 상관관계에 영향을 미칠 수 있다.
 
 **결론:** 업종은 대체로 동행하지만 그 정도는 업종 조합과 시기에 따라 달랐다. 단기 동행성과 장기 누적 성과 격차는 서로 다른 특성이다.
 
-[상세 보고서](common_question_3_report.md) · [코드 및 결과](common3_report_with_figures/)
+[상세 보고서](01_common_questions/Q3_sector_correlation/README.md) · [코드 및 결과](01_common_questions/Q3_sector_correlation/)
 
 ### Q4. 거래량은 가격을 앞서는가, 뒤따르는가?
 
 직전 20거래일 평균 거래량의 3배 이상을 급증으로 정의하고 동일 종목 사건 간격을 20거래일 초과로 제한하였다. 급증 당일 수익률 절댓값 30% 이하 조건을 적용한 기본 사건은 8,767건이다.
 
-![거래량 급증 전후 주가 반응](common4_report_with_figures/figures/05_volume_spike_before_after_final.png)
+![거래량 급증 전후 주가 반응](01_common_questions/Q4_volume_price/figures/05_volume_spike_before_after_final.png)
 
 | 구간 | 수익률 중앙값 | 상승 비율 |
 |---|---:|---:|
@@ -93,23 +93,23 @@ Q2–Q4의 대표 업종은 기준일 시가총액 비중 약 71.13%를 차지�
 
 **결론:** 거래량 급증과 당일 가격 상승은 동반되었지만 이후 지속 상승은 중앙값 기준으로 관찰되지 않았다. 일반 거래일 대조군 및 일중 선후관계 검증이 없으므로 거래량의 선행성이나 예측력을 확정할 수 없다.
 
-[상세 보고서](common_question_4_report.md) · [코드 및 결과](common4_report_with_figures/)
+[상세 보고서](01_common_questions/Q4_volume_price/README.md) · [코드 및 결과](01_common_questions/Q4_volume_price/)
 
 ## 4. 재무제표 질문: 기업 특성과 주가 성과
 
 ### F1. 영업이익률이 높은 업종이 주가 수익률도 높았는가?
 
-![영업이익률과 수익률](financial1_report_with_figures/step1_margin_vs_return.png)
+![영업이익률과 수익률](02_financial_questions/F1_operating_margin/step1_margin_vs_return.png)
 
 41개 업종의 평균 영업이익률과 평균 누적수익률 간 피어슨 상관계수는 -0.0236, 스피어만 상관계수는 -0.0589였다. 동일 업종 내부에서는 고영업이익률 집단이 우세한 업종이 19개, 저영업이익률 집단이 우세한 업종이 22개였다. 33개 업종에서 영업이익률 수준과 개선폭의 순위상관계수는 각각 -0.0993, 0.0678이었다. 극단 누적수익률 상·하위 1% 제외 후에도 관계는 약했다.
 
 **결론:** 분석 표본에서 현재 영업이익률이나 과거 개선폭만으로 이후 주가 성과를 충분히 설명하기 어려웠다. 기준일 자료가 코스피 중심이고 원시 종가의 양 끝 비교를 사용했다는 한계가 있다.
 
-[상세 보고서](financial_question_1_report.md) · [코드 및 결과](financial1_report_with_figures/)
+[상세 보고서](02_financial_questions/F1_operating_margin/README.md) · [코드 및 결과](02_financial_questions/F1_operating_margin/)
 
 ### F2. 실적 발표 뒤 주가는 며칠 만에 반응을 끝내는가?
 
-![실적 확정 이후 주가 반응](financial2_report_with_figures/final_earnings_reaction.png)
+![실적 확정 이후 주가 반응](02_financial_questions/F2_earnings_announcement/final_earnings_reaction.png)
 
 HTML에서 확정 영업이익이 처음 관측된 날짜를 사건일로 설정하고 추정치 초과·미달 집단의 시장조정 비정상수익률(AR)과 누적비정상수익률(CAR)을 비교하였다. 사건 후 10거래일의 CAR 차이는 약 0.89%p였으며, 극단 수익률 사건 26건을 제외한 5,561건에서는 0.93%p였다. 제외 후 초과 집단 CAR는 +0.51%, 미달 집단은 -0.42%였다.
 
@@ -117,57 +117,57 @@ HTML에서 확정 영업이익이 처음 관측된 날짜를 사건일로 설정
 
 **결론:** 추정치 초과·미달에 따른 누적 반응 차이는 10거래일까지 관찰되었지만 정확한 반응 종료 시점은 확인하지 못하였다. 실제 공시일과 최초 관측일의 차이, 다중검정 및 기업별 군집효과 미보정에 유의해야 한다.
 
-[상세 보고서](financial_question_2_report.md) · [코드 및 결과](financial2_report_with_figures/)
+[상세 보고서](02_financial_questions/F2_earnings_announcement/README.md) · [코드 및 결과](02_financial_questions/F2_earnings_announcement/)
 
 ### F3. 추정치는 어느 업종에서 가장 많이 빗나갔는가?
 
-![업종별 추정 오차](financial3_report_with_figures/figures/step1_sector_error_ranking.png)
+![업종별 추정 오차](02_financial_questions/F3_forecast_error/figures/step1_sector_error_ranking.png)
 
 45개 업종의 5,831개 기업·분기 관측에서 분기 영업이익 추정치와 확정치를 비교하였다. 상대 오차 sAPE 중앙값은 생명과학도구및서비스 103.59%, 자동차 5.87%로 업종 간 차이가 컸다.
 
-![추정치 수정 과정](financial3_report_with_figures/figures/step2_forecast_error_trend.png)
+![추정치 수정 과정](02_financial_questions/F3_forecast_error/figures/step2_forecast_error_trend.png)
 
 동일 기업·분기 2,507건의 균형 표본에서 sAPE 중앙값은 확정 관측 90일 전 29.86%에서 직전 23.85%로 감소하였다. 전체 표본의 과대 추정 비율은 57.40%, 과소 추정은 41.67%였으며 45개 업종 중 35개에서 과대 추정이 우세하였다.
 
 **결론:** 추정 오차의 크기와 방향은 업종과 시기에 따라 달랐으며, 확정 관측에 가까워질수록 전반적으로 정확도가 개선되었다. 추정치 확보 가능 표본과 sAPE의 200% 상한에 유의해야 한다.
 
-[상세 보고서](financial_question_3_report.md) · [코드 및 결과](financial3_report_with_figures/)
+[상세 보고서](02_financial_questions/F3_forecast_error/README.md) · [코드 및 결과](02_financial_questions/F3_forecast_error/)
 
 ### F4. 부채비율이 높은 업종이 더 크게 흔들렸는가?
 
-![부채비율과 업종 변동성](financial4_report_with_figures/figures/step1_debt_volatility_scatter.png)
+![부채비율과 업종 변동성](02_financial_questions/F4_debt_ratio/figures/step1_debt_volatility_scatter.png)
 
 기준일 연간 부채비율의 업종별 중앙값과 이후 동일가중 업종 일별 수익률의 연환산 변동성을 비교하였다. 기본 61개 업종에서 피어슨 상관계수는 0.0469, 스피어만 상관계수는 0.0262였다. 고부채 집단의 평균 연환산 변동성은 저부채 집단보다 1.71%p 높았으나 중앙값 차이는 0.28%p였다.
 
-![시장 상황별 부채비율과 변동성](financial4_report_with_figures/figures/step2_regime_volatility_scatter.png)
+![시장 상황별 부채비율과 변동성](02_financial_questions/F4_debt_ratio/figures/step2_regime_volatility_scatter.png)
 
 시장 대용지표 수익률 하위 10%를 급락일로 정의하였다. 보통일과 급락일의 피어슨 상관계수는 각각 0.0902, 0.0039였다. 금융업종 포함 여부, 가중 방식, 최소 종목 수 및 급락일 기준을 변경해도 강한 양의 관계는 나타나지 않았다.
 
 **결론:** 분석 기간에 부채비율이 높은 업종이 더 크게 흔들린다는 뚜렷한 관계는 확인되지 않았다. 공식 시장지수가 아닌 자체 대용지표를 사용했다는 한계가 있다.
 
-[상세 보고서](financial_question_4_report.md) · [코드 및 결과](financial4_report_with_figures/)
+[상세 보고서](02_financial_questions/F4_debt_ratio/README.md) · [코드 및 결과](02_financial_questions/F4_debt_ratio/)
 
 ### F5. PBR이 1 아래인 종목은 2년 반 뒤 어떻게 됐는가?
 
-![업종별 저PBR 비율](financial5_report_with_figures/figures/step1_low_pbr_ratio.png)
+![업종별 저PBR 비율](02_financial_questions/F5_low_pbr/figures/step1_low_pbr_ratio.png)
 
 기준일 유효 PBR 2,612개 종목 중 1,252개(47.93%)가 저PBR이었다. 저PBR 종목 수는 자동차부품 105개로 가장 많았고, 최소 5종목 업종 중 저PBR 비율은 항공화물운송과물류가 100%(12/12)로 가장 높았다.
 
-![ROE별 누적수익률](financial5_report_with_figures/figures/step2_roe_return_comparison.png)
+![ROE별 누적수익률](02_financial_questions/F5_low_pbr/figures/step2_roe_return_comparison.png)
 
 일별 복리 누적 기준 ROE 양수 집단 880개의 평균 수익률은 21.39%, 음수 집단 307개는 1.54%였다. 동일 업종 비교에서도 23개 중 17개 업종에서 양수 집단의 중앙값 수익률이 높았다. 그러나 시작·종료 종가 직접 비교에서는 평균 차이가 -62.84%p로 역전되었다. 기준가격 불일치와 수익률 방식 차이가 큰 종목을 추가 점검했으며 기업행동의 정확한 원인은 확정하지 못하였다.
 
-![저PBR 상태 변화](financial5_report_with_figures/figures/step3_resolution_status.png)
+![저PBR 상태 변화](02_financial_questions/F5_low_pbr/figures/step3_resolution_status.png)
 
 종료일 유효 PBR 1,201개 중 103개(8.58%)가 PBR 1 이상으로 전환되었고 1,098개는 저PBR을 유지하였다. ROE 양수 집단의 해소율은 6.71%, 음수 집단은 12.58%였다. 해소율 차이의 방향은 비교한 민감도 조건에서 유지되었다.
 
-![PBR 변화 분해](financial5_report_with_figures/figures/step3_pbr_decomposition.png)
+![PBR 변화 분해](02_financial_questions/F5_low_pbr/figures/step3_pbr_decomposition.png)
 
 두 수익률 방식의 차이가 10%p 이하인 해소 종목 21개 중 12개에서 역산 BPS 감소가 PBR 상승에 기여하였다. 이는 제한된 보조 표본의 수학적 분해이며 실제 재무제표 BPS 변화나 인과관계를 독립적으로 확인한 것은 아니다.
 
 **결론:** 대부분의 저PBR 종목은 종료일에도 저PBR 상태였으며, PBR 기준선 통과와 투자 성과 개선은 동일한 개념이 아니다.
 
-[상세 보고서](financial_question_5_report.md) · [코드 및 결과](financial5_report_with_figures/)
+[상세 보고서](02_financial_questions/F5_low_pbr/README.md) · [코드 및 결과](02_financial_questions/F5_low_pbr/)
 
 ## 5. 종합 분석
 
@@ -206,12 +206,12 @@ HTML에서 확정 영업이익이 처음 관측된 날짜를 사건일로 설정
 
 | 질문 | 상세 보고서 | 코드·그래프·결과 자료 |
 |---|---|---|
-| Q1 | [보고서](common_question_1_report.md) | [분석 자료](common1_report_with_figures/) |
-| Q2 | [보고서](common_question_2_report.md) | [분석 자료](common2_report_with_figures/) |
-| Q3 | [보고서](common_question_3_report.md) | [분석 자료](common3_report_with_figures/) |
-| Q4 | [보고서](common_question_4_report.md) | [분석 자료](common4_report_with_figures/) |
-| F1 | [보고서](financial_question_1_report.md) | [분석 자료](financial1_report_with_figures/) |
-| F2 | [보고서](financial_question_2_report.md) | [분석 자료](financial2_report_with_figures/) |
-| F3 | [보고서](financial_question_3_report.md) | [분석 자료](financial3_report_with_figures/) |
-| F4 | [보고서](financial_question_4_report.md) | [분석 자료](financial4_report_with_figures/) |
-| F5 | [보고서](financial_question_5_report.md) | [분석 자료](financial5_report_with_figures/) |
+| Q1 | [보고서](01_common_questions/Q1_market_cap/README.md) | [분석 자료](01_common_questions/Q1_market_cap/) |
+| Q2 | [보고서](01_common_questions/Q2_sector_returns/README.md) | [분석 자료](01_common_questions/Q2_sector_returns/) |
+| Q3 | [보고서](01_common_questions/Q3_sector_correlation/README.md) | [분석 자료](01_common_questions/Q3_sector_correlation/) |
+| Q4 | [보고서](01_common_questions/Q4_volume_price/README.md) | [분석 자료](01_common_questions/Q4_volume_price/) |
+| F1 | [보고서](02_financial_questions/F1_operating_margin/README.md) | [분석 자료](02_financial_questions/F1_operating_margin/) |
+| F2 | [보고서](02_financial_questions/F2_earnings_announcement/README.md) | [분석 자료](02_financial_questions/F2_earnings_announcement/) |
+| F3 | [보고서](02_financial_questions/F3_forecast_error/README.md) | [분석 자료](02_financial_questions/F3_forecast_error/) |
+| F4 | [보고서](02_financial_questions/F4_debt_ratio/README.md) | [분석 자료](02_financial_questions/F4_debt_ratio/) |
+| F5 | [보고서](02_financial_questions/F5_low_pbr/README.md) | [분석 자료](02_financial_questions/F5_low_pbr/) |
