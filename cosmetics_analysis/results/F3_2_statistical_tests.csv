@@ -1,0 +1,2 @@
+﻿events,stocks,mean_improvement,median_improvement,wilcoxon_p_unadjusted,sign_test_p_unadjusted,cluster_bootstrap_ci_low,cluster_bootstrap_ci_high
+76,19,3.656924667146869,2.5265921489512357,0.0001221915181191286,0.0001942977864148144,1.723266441276199,5.691730564266193

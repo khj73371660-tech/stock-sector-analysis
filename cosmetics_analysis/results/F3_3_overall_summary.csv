@@ -1,0 +1,2 @@
+﻿events,stocks,overestimated,underestimated,exact,overestimate_pct,underestimate_pct,exact_pct,mean_error,median_error,MAE,mean_signed_sPE,median_signed_sPE,mean_sAPE,median_sAPE,std_signed_sPE
+182.0,27.0,106.0,72.0,4.0,58.24175824175825,39.56043956043956,2.197802197802198,-17.093406593406595,-5.5,70.70879120879121,-23.242205009641737,-5.003860545227772,38.930752021734975,17.5626159554731,57.98866892835013

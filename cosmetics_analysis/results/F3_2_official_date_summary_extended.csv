@@ -1,0 +1,2 @@
+﻿events,stocks,mean_lag_days,median_lag_days,min_lag_days,max_lag_days,post_observed_events,post_revision_events,total_post_revisions,paired_events,mean_pre_sAPE,mean_archive_final_sAPE,mean_pre_AE,mean_archive_final_AE,mean_sAPE_improvement,mean_AE_improvement
+16,9,29.3125,22.0,9,67,16,5,5,16,114.43198587447696,114.25746955533126,281.4375,279.0,0.17451631914572663,2.4375

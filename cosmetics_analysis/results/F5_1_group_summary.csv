@@ -1,0 +1,3 @@
+﻿pbr_group,stocks,share_pct,positive_roe,negative_roe,zero_roe,missing_roe,pbr_n,pbr_mean,pbr_median,roe_n,roe_mean,roe_median,operating_margin_n,operating_margin_mean,operating_margin_median,debt_ratio_n,debt_ratio_mean,debt_ratio_median,mktcap_100mn_n,mktcap_100mn_mean,mktcap_100mn_median
+low_pbr,16,29.629629629629626,8,8,0,0,16,0.6,0.605,16,-2.555,0.335,16,-6.048125000000001,2.865,16,27.5725,20.314999999999998,16,2476.625,563.5
+normal_pbr,38,70.37037037037037,22,15,0,1,38,3.123421052631579,2.19,37,-7.333783783783784,3.72,38,-7.8355263157894735,6.345000000000001,38,83.30947368421052,64.77,38,6525.368421052632,1143.0

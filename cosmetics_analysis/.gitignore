@@ -1,0 +1,36 @@
+# Backup files
+backups/
+*.zip
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unfinished presentation figures
+presentation_figures/
+
+# Temporary review files
+F1_F5_figures_review.pdf
+F1_F5_figure_scripts_collection.txt

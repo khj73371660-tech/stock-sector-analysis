@@ -1,0 +1,7 @@
+﻿period,start,end,common_valid_stocks,low_start,low_end,entered,exited,remained_low,invalid_start,invalid_end
+initial_to_may2024,2024-04-16,2024-05-31,54,16,12,1,5,11,1,0
+november2024,2024-10-31,2024-11-29,55,15,19,4,0,15,0,0
+recovery2025,2025-03-31,2025-06-30,55,19,14,2,7,12,0,0
+rise2026,2025-12-30,2026-06-30,54,19,27,8,0,19,0,1
+june2026,2026-05-27,2026-06-30,54,22,27,5,0,22,0,1
+full_period,2024-04-16,2026-09-02,53,16,25,11,2,14,1,1

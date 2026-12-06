@@ -1,0 +1,4 @@
+﻿scenario,positive_resolved,positive_retained,negative_resolved,negative_retained,fisher_p
+all,0,8,2,6,0.4666666666666667
+end_date_traded,0,8,1,6,0.4666666666666667
+end_date_matched,0,8,1,6,0.4666666666666667

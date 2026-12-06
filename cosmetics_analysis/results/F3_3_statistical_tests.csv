@@ -1,0 +1,2 @@
+﻿events,stocks,overestimated,underestimated,exact,overestimate_pct,overestimate_nonzero_pct,mean_error,median_error,mean_signed_sPE,median_signed_sPE,binomial_p,over_ci_low,over_ci_high,spe_ci_low,spe_ci_high,error_ci_low,error_ci_high
+182,27,106,72,4,58.24175824175825,59.55056179775281,-17.093406593406595,-5.5,-23.242205009641737,-5.003860545227772,0.013158485027311161,50.335245724182734,68.78621921136924,-34.96471089257986,-13.098767917115815,-39.59944945114514,2.8872906403940872
