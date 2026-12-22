@@ -868,7 +868,7 @@ PBR은 주가와 BPS의 시점 및 회계자료 갱신 시점에 영향을 받�
 
 ### 10.2 GitHub 저장소에서 확인할 자료
 
-프로젝트의 공개 저장소는 `https://github.com/khj73371660-tech/stock-sector-analysis`이다. 저장소에서 확인한 주요 디렉터리는 `01_common_questions/`, `02_financial_questions/`, `03_presentation/`, `cosmetics_analysis/`이다. 기존 루트의 `final_report.md`는 F1~F5를 전체 업종 분석으로 기술한 구버전이므로, 본 보고서를 `report/report.md`로 추가하고 README에서 이 파일을 최종 보고서로 연결하는 방식으로 구분한다. 아래 경로는 보고서를 저장소의 `report/` 폴더에 두는 것을 전제로 한 상대 경로다.
+프로젝트의 공개 저장소는 `https://github.com/khj73371660-tech/stock-sector-analysis`이다. 저장소에서 확인한 주요 디렉터리는 `01_common_questions/`, `02_financial_questions/`, `03_presentation/`, `cosmetics_analysis/`이다. 최종 통합 보고서는 `report/final_report.md`에 저장되어 있으며, 루트 `README.md`에서 해당 파일을 최종 보고서로 연결한다. `02_financial_questions/`에는 이전 단계의 전체 업종 재무 질문 분석 자료가 남아 있다. 이번 최종 보고서의 화장품 업종 F1~F5 분석은 `cosmetics_analysis/`의 `scripts/`, `results/`, `figures/`, `reports/`를 기준으로 확인해야 한다. 아래 경로는 보고서를 저장소의 `report/` 폴더에 두는 것을 전제로 한 상대 경로다.
 
 - Q1: `01_common_questions/Q1_market_cap/`
 - Q2: `01_common_questions/Q2_sector_returns/`
@@ -912,16 +912,15 @@ F1-1의 초기 분석 파일 중 `F1_1_correlation.csv`와 `F1_1_group_compariso
 
 ### 10.4 재현 실행 시 필요한 정보
 
-다른 사용자가 결과를 재현하려면 다음 정보가 README와 코드에 함께 제공되어야 한다.
+현재 GitHub 저장소에서 확인할 수 있는 재현 자료와 한계는 다음과 같다.
 
-1. Python 버전 및 필요한 패키지 목록
-2. 원본 HTML 아카이브를 저장한 경로
-3. 원자료에서 주가·재무자료를 생성하는 코드 실행 순서
-4. 질문별 분석 코드 실행 순서
-5. 각 그림과 표를 생성하는 코드 및 입력 자료 파일의 대응 관계
-6. 원자료가 공개 저장소에 포함되지 않는 경우 원자료를 별도로 준비해야 한다는 안내
+1. **코드:** 공통 질문 Q1~Q4의 분석 코드는 각 질문 폴더의 `common*_code/` 또는 `code/`에 있으며, 화장품 F1~F5의 분석·검증·그래프 생성 코드는 `cosmetics_analysis/scripts/`에 있다.
+2. **결과와 그래프:** 질문별 결과 CSV는 `cosmetics_analysis/results/`, 그래프는 `cosmetics_analysis/figures/` 및 각 공통 질문 폴더에 저장되어 있다. 세부 분석 보고서는 각 질문 폴더의 README와 `cosmetics_analysis/reports/`에서 확인할 수 있다.
+3. **원자료:** 원본 HTML 아카이브와 통합 Parquet 자료(`price_all.parquet`, `financial_all.parquet`)는 용량과 재배포 문제로 공개 저장소에 포함하지 않았다. 학교 서버에 보관한 원자료를 별도로 준비해야 한다.
+4. **실행 환경:** 현재 저장소에는 Python 버전과 패키지 버전을 고정한 `requirements.txt` 또는 `environment.yml`이 없고, 모든 질문을 처음부터 순서대로 실행하는 단일 실행 스크립트도 제공하지 않는다. 일부 스크립트는 학교 서버의 작업 경로를 전제로 하므로, 다른 환경에서는 입력 경로를 수정해야 한다.
+5. **재현 범위:** 따라서 저장소만으로는 원본 HTML 수집·전처리부터 최종 결과까지 완전한 자동 재현이 보장되지 않는다. 다만 공개된 코드, 결과 CSV, 그래프, 세부 보고서를 통해 분석 정의와 주요 결과를 확인할 수 있다. 원자료와 실행 환경이 준비되지 않은 상태에서 전체 분석을 완전히 재실행할 수 있다고 주장하지 않는다.
 
-원본 HTML 아카이브는 용량과 재배포 문제로 공개 저장소에 포함하지 않는다. 따라서 저장소만 내려받은 사용자는 원자료를 별도로 준비해야 한다. 현재 저장소는 교수님이 권장한 `report/`, `code/`, `data/processed/`, `figures/`, `docs/ai_log.md` 구조와 디렉터리 이름이 완전히 같지는 않다. 본문은 기존 분석 폴더를 유지하면서 `report/report.md`에서 상대 경로로 참조하는 구성이다. 원자료를 별도로 준비하지 않은 상태에서 저장소만으로 모든 그림을 재생성할 수 있다고 주장하지 않는다.
+보고서의 그래프 경로는 이 파일을 저장소의 `report/` 폴더에 두는 것을 기준으로 한 상대 경로다.
 
 ### 10.5 AI 사용 기록
 
