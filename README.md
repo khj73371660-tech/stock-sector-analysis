@@ -17,8 +17,7 @@
 | Q2. 업종 간 수익률 격차 | [보고서](01_common_questions/Q2_sector_returns/README.md) | [자료 폴더](01_common_questions/Q2_sector_returns/) |
 | Q3. 업종 간 동행성 | [보고서](01_common_questions/Q3_sector_correlation/README.md) | [자료 폴더](01_common_questions/Q3_sector_correlation/) |
 | Q4. 거래량과 가격의 관계 | [보고서](01_common_questions/Q4_volume_price/README.md) | [자료 폴더](01_common_questions/Q4_volume_price/) |
-| F1. 영업이익률과 수익률 | [보고서](02_financial_questions/F1_operating_margin/README.md) | [자료 폴더](02_financial_questions/F1_operating_margin/) |
-| F2. 실적 발표 전후 주가 반응 | [보고서](02_financial_questions/F2_earnings_announcement/README.md) | [자료 폴더](02_financial_questions/F2_earnings_announcement/) |
-| F3. 업종별 추정 오차 | [보고서](02_financial_questions/F3_forecast_error/README.md) | [자료 폴더](02_financial_questions/F3_forecast_error/) |
-| F4. 부채비율과 변동성 | [보고서](02_financial_questions/F4_debt_ratio/README.md) | [자료 폴더](02_financial_questions/F4_debt_ratio/) |
-| F5. 저 PBR 종목의 변화 | [보고서](02_financial_questions/F5_low_pbr/README.md) | [자료 폴더](02_financial_questions/F5_low_pbr/) |
+| F1~F5. 화장품 업종 재무 분석 | [종합 보고서·세부 보고서](cosmetics_analysis/README.md) | [분석 코드](cosmetics_analysis/scripts/) · [결과](cosmetics_analysis/results/) · [그래프](cosmetics_analysis/figures/) |
+
+
+> 참고: `02_financial_questions/`에는 이전 단계의 전체 업종 재무 질문 분석 자료가 포함되어 있다. 최종 보고서의 화장품 업종 F1~F5 결과는 `cosmetics_analysis/`를 기준으로 확인한다.
