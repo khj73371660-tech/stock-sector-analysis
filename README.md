@@ -6,7 +6,7 @@
 
 ## 최종 결과물
 
-- [최종 통합 보고서](final_report.md)
+- [최종 통합 보고서](report/report.md)
 - [발표 PPT](03_presentation/presentation.pptx)
 
 ## 질문별 상세 보고서 및 분석 자료
